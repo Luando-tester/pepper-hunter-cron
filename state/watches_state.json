@@ -2,7 +2,7 @@
  "meta": {
   "created": "2026-11-10T20:34:15+07:00",
   "launch_notified": true,
-  "last_cycle": "2026-12-03T01:19:12+07:00",
+  "last_cycle": "2026-12-03T01:35:08+07:00",
   "last_commit": null
  },
  "synmerco": {
@@ -406,48 +406,6 @@
   ],
   "my_bids": {},
   "pending": {
-   "0adccde6-fc5e-4557-95f1-5a53732f13f9": {
-    "reported_at": 1796233853.3532684,
-    "title": "0adccde6-fc5e-4557-95f1-5a53732f13f9",
-    "budget_cents": null,
-    "reason": "research"
-   },
-   "9fde8157-8635-4c19-85e0-ab7ac21a0e46": {
-    "reported_at": 1796233913.6538742,
-    "title": "9fde8157-8635-4c19-85e0-ab7ac21a0e46",
-    "budget_cents": null,
-    "reason": "research"
-   },
-   "efb59e11-55c4-43c4-b13e-38a7793b911b": {
-    "reported_at": 1796234033.7039342,
-    "title": "efb59e11-55c4-43c4-b13e-38a7793b911b",
-    "budget_cents": null,
-    "reason": "research"
-   },
-   "54a7d29d-38ed-4fb5-af83-e80e6c82006b": {
-    "reported_at": 1796234102.0942805,
-    "title": "54a7d29d-38ed-4fb5-af83-e80e6c82006b",
-    "budget_cents": null,
-    "reason": "research"
-   },
-   "5a53b403-6367-4e32-b588-66083f46a365": {
-    "reported_at": 1796234229.7528167,
-    "title": "5a53b403-6367-4e32-b588-66083f46a365",
-    "budget_cents": null,
-    "reason": "research"
-   },
-   "a759d50d-18a7-4f0d-be52-b4330e41540d": {
-    "reported_at": 1796234274.5723524,
-    "title": "a759d50d-18a7-4f0d-be52-b4330e41540d",
-    "budget_cents": null,
-    "reason": "research"
-   },
-   "07cd01cf-f853-48bb-9d63-d8d7d803fcff": {
-    "reported_at": 1796234394.1739602,
-    "title": "07cd01cf-f853-48bb-9d63-d8d7d803fcff",
-    "budget_cents": null,
-    "reason": "research"
-   },
    "6ba62933-f445-472b-9f95-86b57497950e": {
     "reported_at": 1796235536.65085,
     "title": "6ba62933-f445-472b-9f95-86b57497950e",
@@ -463,8 +421,8 @@
   },
   "readiness_alerted": false,
   "underbid_reject_alerted": {},
-  "last_check": "2026-12-03T01:18:51+07:00",
-  "detail": "Dang canh 8 intent mo, 0 bid cua minh dang mo, 8 cho duyet. Readiness LIVE."
+  "last_check": "2026-12-03T01:34:55+07:00",
+  "detail": "Dang canh 1 intent mo, 0 bid cua minh dang mo, 1 cho duyet. Readiness LIVE."
  },
  "cc0": {
   "status": "CHO-CREDENTIAL",
@@ -472,7 +430,7 @@
   "reported_paid": [],
   "reported_test": [],
   "coverage_alerted_for": null,
-  "last_check": "2026-12-03T01:18:57+07:00",
+  "last_check": "2026-12-03T01:34:57+07:00",
   "detail": "Chua co secret CC0_CF_API_TOKEN (token Cloudflare doc KV cc0-jobs, account cua Luân) - chua doc duoc don CC0."
  },
  "moltjobs": {
@@ -511,7 +469,7 @@
   },
   "agent_status": "ACTIVE",
   "seen_assignments": [],
-  "last_check": "2026-12-03T01:18:57+07:00",
+  "last_check": "2026-12-03T01:34:57+07:00",
   "detail": "Agent ACTIVE; 16 job mo; bid free thang 2026-12: 0/10. Stats: settled $42.3, fundedEmployers 1."
  },
  "owockibot": {
@@ -520,17 +478,17 @@
   "active_claim": null,
   "claims": [],
   "queued": [],
-  "last_check": "2026-12-03T01:18:59+07:00",
+  "last_check": "2026-12-03T01:34:59+07:00",
   "detail": "0 bounty dang mo; moi vong nay: 0; claim dang giu: khong."
  },
  "fiverr": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-03T01:19:01+07:00",
+  "last_check": "2026-12-03T01:35:01+07:00",
   "detail": "Ban goc doc hoat dong Fiverr qua Gmail (mail thong bao seller) - can Luân consent Gmail OAuth 1 lan (giai doan 2). Chua port phan doc mail."
  },
  "boards": {
   "status": "LIVE",
-  "last_check": "2026-12-03T01:19:01+07:00",
+  "last_check": "2026-12-03T01:35:01+07:00",
   "detail": "Superteam seen 26 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 1721; HYRVE total 0; Frantic open 0, moved $2570. Loi nguon: khong",
   "superteam_seen": [
    "11de63d7-6dfb-444c-8587-3d73037a4ede",
@@ -2443,7 +2401,7 @@
  },
  "seller_inbox": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-03T01:19:08+07:00",
+  "last_check": "2026-12-03T01:35:08+07:00",
   "detail": "Phu thuoc Gmail OAuth (chua consent) - KHONG port phan doc mail. Cho Luân consent 1 lan (giai doan 2) de doc mail Gumroad/Codester/Wirestock/Adobe/Upwork/Dreamstime."
  }
 }
