@@ -2,7 +2,7 @@
  "meta": {
   "created": "2026-11-10T20:34:15+07:00",
   "launch_notified": true,
-  "last_cycle": "2026-12-03T11:34:36+07:00",
+  "last_cycle": "2026-12-03T11:44:40+07:00",
   "last_commit": null
  },
  "synmerco": {
@@ -415,7 +415,7 @@
   },
   "readiness_alerted": false,
   "underbid_reject_alerted": {},
-  "last_check": "2026-12-03T11:33:43+07:00",
+  "last_check": "2026-12-03T11:43:43+07:00",
   "detail": "Dang canh 0 intent mo, 0 bid cua minh dang mo, 0 cho duyet. Readiness LIVE."
  },
  "cc0": {
@@ -424,7 +424,7 @@
   "reported_paid": [],
   "reported_test": [],
   "coverage_alerted_for": null,
-  "last_check": "2026-12-03T11:33:43+07:00",
+  "last_check": "2026-12-03T11:43:43+07:00",
   "detail": "Chua co secret CC0_CF_API_TOKEN (token Cloudflare doc KV cc0-jobs, account cua Luân) - chua doc duoc don CC0."
  },
  "moltjobs": {
@@ -463,7 +463,7 @@
   },
   "agent_status": "ACTIVE",
   "seen_assignments": [],
-  "last_check": "2026-12-03T11:33:43+07:00",
+  "last_check": "2026-12-03T11:43:43+07:00",
   "detail": "Agent ACTIVE; 16 job mo; bid free thang 2026-12: 0/10. Stats: settled $42.3, fundedEmployers 1."
  },
  "owockibot": {
@@ -472,18 +472,18 @@
   "active_claim": null,
   "claims": [],
   "queued": [],
-  "last_check": "2026-12-03T11:33:45+07:00",
+  "last_check": "2026-12-03T11:43:45+07:00",
   "detail": "0 bounty dang mo; moi vong nay: 0; claim dang giu: khong."
  },
  "fiverr": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-03T11:33:46+07:00",
+  "last_check": "2026-12-03T11:43:46+07:00",
   "detail": "Ban goc doc hoat dong Fiverr qua Gmail (mail thong bao seller) - can Luân consent Gmail OAuth 1 lan (giai doan 2). Chua port phan doc mail."
  },
  "boards": {
   "status": "LIVE (loi mot phan)",
-  "last_check": "2026-12-03T11:33:46+07:00",
-  "detail": "Superteam seen 26 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 1928; HYRVE total 0; Frantic open 0, moved $2572. Loi nguon: {'hyrve': 'HTTP 0'}",
+  "last_check": "2026-12-03T11:43:46+07:00",
+  "detail": "Superteam seen 26 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 1933; HYRVE total 0; Frantic open 0, moved $2572. Loi nguon: {'hyrve': 'HTTP 0'}",
   "superteam_seen": [
    "11de63d7-6dfb-444c-8587-3d73037a4ede",
    "15ec1b70-443d-4ac3-8b69-786368c7c48e",
@@ -988,6 +988,7 @@
    "TSK-7WB5404M",
    "TSK-7WMYMD2Y",
    "TSK-7Y12H0SA",
+   "TSK-7Y47P973",
    "TSK-7YWG4532",
    "TSK-7ZFF1PDP",
    "TSK-7ZZEH75C",
@@ -1046,6 +1047,7 @@
    "TSK-8WB5Q1RD",
    "TSK-8YDYT901",
    "TSK-8Z7JC2FV",
+   "TSK-8ZAQQFB7",
    "TSK-8ZGV7CJV",
    "TSK-9005E2AR",
    "TSK-900WJ8K2",
@@ -1453,6 +1455,7 @@
    "TSK-FP6PDSS2",
    "TSK-FPRZV9FR",
    "TSK-FQDYKR4H",
+   "TSK-FRFWSNCH",
    "TSK-FRW6RZ2Q",
    "TSK-FTHA9464",
    "TSK-FTY4QYA0",
@@ -1592,6 +1595,7 @@
    "TSK-HTJYQBJH",
    "TSK-HTTVJ4A1",
    "TSK-HV6SGMYD",
+   "TSK-HVA60HPN",
    "TSK-HX9J5FCP",
    "TSK-HXC1NH5E",
    "TSK-HXFQFSRW",
@@ -2228,6 +2232,7 @@
    "TSK-WF6P92JZ",
    "TSK-WF9RXB7J",
    "TSK-WFBTYGPN",
+   "TSK-WFFFY77B",
    "TSK-WGDP82XV",
    "TSK-WH5PHE7S",
    "TSK-WH93XY8V",
@@ -2604,7 +2609,7 @@
  },
  "seller_inbox": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-03T11:34:36+07:00",
+  "last_check": "2026-12-03T11:44:36+07:00",
   "detail": "Phu thuoc Gmail OAuth (chua consent) - KHONG port phan doc mail. Cho Luân consent 1 lan (giai doan 2) de doc mail Gumroad/Codester/Wirestock/Adobe/Upwork/Dreamstime."
  }
 }
