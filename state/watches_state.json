@@ -2,7 +2,7 @@
  "meta": {
   "created": "2026-11-10T20:34:15+07:00",
   "launch_notified": true,
-  "last_cycle": "2026-12-04T13:54:50+07:00",
+  "last_cycle": "2026-12-04T14:09:53+07:00",
   "last_commit": null
  },
  "synmerco": {
@@ -420,7 +420,7 @@
   },
   "readiness_alerted": false,
   "underbid_reject_alerted": {},
-  "last_check": "2026-12-04T13:53:56+07:00",
+  "last_check": "2026-12-04T14:08:59+07:00",
   "detail": "Dang canh 0 intent mo, 0 bid cua minh dang mo, 0 cho duyet. Readiness LIVE."
  },
  "cc0": {
@@ -429,7 +429,7 @@
   "reported_paid": [],
   "reported_test": [],
   "coverage_alerted_for": null,
-  "last_check": "2026-12-04T13:53:57+07:00",
+  "last_check": "2026-12-04T14:09:00+07:00",
   "detail": "Chua co secret CC0_CF_API_TOKEN (token Cloudflare doc KV cc0-jobs, account cua Luân) - chua doc duoc don CC0."
  },
  "moltjobs": {
@@ -468,7 +468,7 @@
   },
   "agent_status": "ACTIVE",
   "seen_assignments": [],
-  "last_check": "2026-12-04T13:53:57+07:00",
+  "last_check": "2026-12-04T14:09:00+07:00",
   "detail": "Agent ACTIVE; 16 job mo; bid free thang 2026-12: 0/10. Stats: settled $42.3, fundedEmployers 1."
  },
  "owockibot": {
@@ -477,18 +477,18 @@
   "active_claim": null,
   "claims": [],
   "queued": [],
-  "last_check": "2026-12-04T13:53:58+07:00",
+  "last_check": "2026-12-04T14:09:01+07:00",
   "detail": "0 bounty dang mo; moi vong nay: 0; claim dang giu: khong."
  },
  "fiverr": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-04T13:54:00+07:00",
+  "last_check": "2026-12-04T14:09:02+07:00",
   "detail": "Ban goc doc hoat dong Fiverr qua Gmail (mail thong bao seller) - can Luân consent Gmail OAuth 1 lan (giai doan 2). Chua port phan doc mail."
  },
  "boards": {
   "status": "LIVE (loi mot phan)",
-  "last_check": "2026-12-04T13:54:00+07:00",
-  "detail": "Superteam seen 26 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 2133; HYRVE total 0; Frantic open 0, moved $2573.5. Loi nguon: {'hyrve': 'HTTP 0'}",
+  "last_check": "2026-12-04T14:09:02+07:00",
+  "detail": "Superteam seen 26 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 2142; HYRVE total 0; Frantic open 0, moved $2573.5. Loi nguon: {'hyrve': 'HTTP 0'}",
   "superteam_seen": [
    "11de63d7-6dfb-444c-8587-3d73037a4ede",
    "15ec1b70-443d-4ac3-8b69-786368c7c48e",
@@ -628,6 +628,7 @@
    "TSK-1J0VFGFF",
    "TSK-1J3XXGRA",
    "TSK-1J90NZ4E",
+   "TSK-1KCFKB38",
    "TSK-1MJH1JGP",
    "TSK-1NR59TQM",
    "TSK-1Q8EHH8A",
@@ -640,6 +641,7 @@
    "TSK-1V38G7X5",
    "TSK-1VN0EFN5",
    "TSK-1WSH40QY",
+   "TSK-1X9E07ZA",
    "TSK-1XX7JQ5D",
    "TSK-1Z6TAHRJ",
    "TSK-1ZCY24YH",
@@ -877,6 +879,7 @@
    "TSK-5GPMSY37",
    "TSK-5GSSF66X",
    "TSK-5H1KQTJ9",
+   "TSK-5HCY4QJM",
    "TSK-5HD63YCS",
    "TSK-5HDFDX3K",
    "TSK-5HPXAAKN",
@@ -1351,6 +1354,7 @@
    "TSK-CTQZG632",
    "TSK-CVMJED69",
    "TSK-CW0CTB1F",
+   "TSK-CXBJY3ZS",
    "TSK-CXJVTGAB",
    "TSK-CXWA6RC2",
    "TSK-CYPCK2E8",
@@ -1591,6 +1595,7 @@
    "TSK-G83JYK9P",
    "TSK-G88CD5CZ",
    "TSK-G8MKAQJK",
+   "TSK-G94HBYEP",
    "TSK-G9CF4GCW",
    "TSK-G9QA60A4",
    "TSK-G9T37GRA",
@@ -2052,6 +2057,7 @@
    "TSK-Q5TTJMG8",
    "TSK-Q5XHA5ME",
    "TSK-Q5YJQ6KD",
+   "TSK-Q625MKAZ",
    "TSK-Q6TM3PX7",
    "TSK-Q7BAHXN6",
    "TSK-Q7BDFXA4",
@@ -2136,6 +2142,7 @@
    "TSK-R7PSQGDQ",
    "TSK-R8C8M4Q2",
    "TSK-R8F9EV2K",
+   "TSK-R8YW2FSF",
    "TSK-R8ZFSRC9",
    "TSK-RA26BATS",
    "TSK-RB4TQ4G6",
@@ -2250,6 +2257,7 @@
    "TSK-T5JFEHCR",
    "TSK-T600QP4D",
    "TSK-T650B38Z",
+   "TSK-T6HGS2DT",
    "TSK-T6JGN3D5",
    "TSK-T6PP0VWJ",
    "TSK-T6ZVMVX7",
@@ -2461,6 +2469,7 @@
    "TSK-WYD4BG3X",
    "TSK-WYW35CVX",
    "TSK-WZ6803H9",
+   "TSK-WZPX2JFV",
    "TSK-X00PQJAH",
    "TSK-X0E7M7XA",
    "TSK-X0VN5J5A",
@@ -2814,7 +2823,7 @@
  },
  "seller_inbox": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-04T13:54:50+07:00",
+  "last_check": "2026-12-04T14:09:53+07:00",
   "detail": "Phu thuoc Gmail OAuth (chua consent) - KHONG port phan doc mail. Cho Luân consent 1 lan (giai doan 2) de doc mail Gumroad/Codester/Wirestock/Adobe/Upwork/Dreamstime."
  }
 }
