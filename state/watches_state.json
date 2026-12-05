@@ -2,7 +2,7 @@
  "meta": {
   "created": "2026-11-10T20:34:15+07:00",
   "launch_notified": true,
-  "last_cycle": "2026-12-06T06:07:31+07:00",
+  "last_cycle": "2026-12-06T06:10:38+07:00",
   "last_commit": null
  },
  "synmerco": {
@@ -63,6 +63,7 @@
    "2655106d-72e4-4b12-b26a-2cc1c74de36b",
    "2735efe2-313d-4b98-ae89-91b916e81503",
    "28743e84-ec84-41e1-8c5e-5941dc5d0fda",
+   "28b08ac3-97ce-41b7-a058-e6bd256c1f43",
    "2a57a8da-378f-4e3e-a04d-4c4b447dd56c",
    "2bc00a99-5f19-4eee-a263-808367e24eaa",
    "2bcfa70e-ef86-432e-aee9-b8dc47e36ce6",
@@ -439,6 +440,12 @@
     "title": "601b1165-dc1a-4bd8-815e-79076ea02980",
     "budget_cents": null,
     "reason": "research"
+   },
+   "28b08ac3-97ce-41b7-a058-e6bd256c1f43": {
+    "reported_at": 1796512181.1880367,
+    "title": "28b08ac3-97ce-41b7-a058-e6bd256c1f43",
+    "budget_cents": null,
+    "reason": "research"
    }
   },
   "watch_ids": {
@@ -449,8 +456,8 @@
   },
   "readiness_alerted": false,
   "underbid_reject_alerted": {},
-  "last_check": "2026-12-06T06:06:36+07:00",
-  "detail": "Dang canh 1 intent mo, 0 bid cua minh dang mo, 1 cho duyet. Readiness LIVE."
+  "last_check": "2026-12-06T06:09:38+07:00",
+  "detail": "Dang canh 2 intent mo, 0 bid cua minh dang mo, 2 cho duyet. Readiness LIVE."
  },
  "cc0": {
   "status": "CHO-CREDENTIAL",
@@ -458,7 +465,7 @@
   "reported_paid": [],
   "reported_test": [],
   "coverage_alerted_for": null,
-  "last_check": "2026-12-06T06:06:37+07:00",
+  "last_check": "2026-12-06T06:09:41+07:00",
   "detail": "Chua co secret CC0_CF_API_TOKEN (token Cloudflare doc KV cc0-jobs, account cua Luân) - chua doc duoc don CC0."
  },
  "moltjobs": {
@@ -500,7 +507,7 @@
   },
   "agent_status": "ACTIVE",
   "seen_assignments": [],
-  "last_check": "2026-12-06T06:06:37+07:00",
+  "last_check": "2026-12-06T06:09:41+07:00",
   "detail": "Agent ACTIVE; 17 job mo; bid free thang 2026-12: 0/10. Stats: settled $42.3, fundedEmployers 1."
  },
  "owockibot": {
@@ -509,18 +516,18 @@
   "active_claim": null,
   "claims": [],
   "queued": [],
-  "last_check": "2026-12-06T06:06:39+07:00",
+  "last_check": "2026-12-06T06:09:43+07:00",
   "detail": "0 bounty dang mo; moi vong nay: 0; claim dang giu: khong."
  },
  "fiverr": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-06T06:06:41+07:00",
+  "last_check": "2026-12-06T06:09:44+07:00",
   "detail": "Ban goc doc hoat dong Fiverr qua Gmail (mail thong bao seller) - can Luân consent Gmail OAuth 1 lan (giai doan 2). Chua port phan doc mail."
  },
  "boards": {
   "status": "LIVE (loi mot phan)",
-  "last_check": "2026-12-06T06:06:41+07:00",
-  "detail": "Superteam seen 26 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 3005; HYRVE total 0; Frantic open 0, moved $2573.5. Loi nguon: {'hyrve': 'HTTP 0'}",
+  "last_check": "2026-12-06T06:09:44+07:00",
+  "detail": "Superteam seen 26 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 3010; HYRVE total 0; Frantic open 0, moved $2573.5. Loi nguon: {'hyrve': 'HTTP 0'}",
   "superteam_seen": [
    "11de63d7-6dfb-444c-8587-3d73037a4ede",
    "15ec1b70-443d-4ac3-8b69-786368c7c48e",
@@ -822,6 +829,7 @@
    "TSK-313Q8SJK",
    "TSK-315V82W3",
    "TSK-31YFT2BV",
+   "TSK-3220RBPZ",
    "TSK-33MBFWQA",
    "TSK-33NHFQHV",
    "TSK-33PFB2PH",
@@ -3019,6 +3027,7 @@
    "TSK-T6HGS2DT",
    "TSK-T6JGN3D5",
    "TSK-T6PP0VWJ",
+   "TSK-T6VBDHYN",
    "TSK-T6ZVMVX7",
    "TSK-T84TYZNF",
    "TSK-T87H1FS2",
@@ -3045,6 +3054,7 @@
    "TSK-TEY3K0N1",
    "TSK-TFF4JV6J",
    "TSK-TFQY3647",
+   "TSK-TFYB0R5A",
    "TSK-TG5JS2KF",
    "TSK-TGG1Q7CJ",
    "TSK-TGXMS437",
@@ -3363,6 +3373,7 @@
    "TSK-XTAPKK0G",
    "TSK-XTJP7K8C",
    "TSK-XTP0FQH9",
+   "TSK-XVBVQXR9",
    "TSK-XVC5CMZ0",
    "TSK-XVEC494P",
    "TSK-XVFNBSRE",
@@ -3458,6 +3469,7 @@
    "TSK-YTD9JXYB",
    "TSK-YTKV77QE",
    "TSK-YTYN2WVM",
+   "TSK-YVX1FZCM",
    "TSK-YW6DRYF8",
    "TSK-YWFEFWM1",
    "TSK-YWNTF543",
@@ -3718,7 +3730,7 @@
  },
  "seller_inbox": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-06T06:07:31+07:00",
+  "last_check": "2026-12-06T06:10:34+07:00",
   "detail": "Phu thuoc Gmail OAuth (chua consent) - KHONG port phan doc mail. Cho Luân consent 1 lan (giai doan 2) de doc mail Gumroad/Codester/Wirestock/Adobe/Upwork/Dreamstime."
  }
 }
