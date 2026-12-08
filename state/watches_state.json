@@ -2,7 +2,7 @@
  "meta": {
   "created": "2026-11-10T20:34:15+07:00",
   "launch_notified": true,
-  "last_cycle": "2026-12-09T05:44:01+07:00",
+  "last_cycle": "2026-12-09T05:53:22+07:00",
   "last_commit": null
  },
  "synmerco": {
@@ -378,6 +378,7 @@
    "d24dda88-883b-414d-a619-574a798663f9",
    "d272bcf3-b8aa-40ef-b898-bff2a89ead64",
    "d3c2ba12-ae2c-43cc-a9b5-614f2541b067",
+   "d3ec582b-1b61-44cb-b72e-390257083d12",
    "d3fc4421-c47c-4656-a160-3cfde0eec45e",
    "d40c1c63-7dd4-42a8-a65c-235055e02384",
    "d486d523-3609-4d68-bc74-d7f6394dfb58",
@@ -473,21 +474,9 @@
   ],
   "my_bids": {},
   "pending": {
-   "1bfe307f-17d6-4394-aa26-b484ecf98d96": {
-    "reported_at": 1796767861.9227915,
-    "title": "1bfe307f-17d6-4394-aa26-b484ecf98d96",
-    "budget_cents": null,
-    "reason": "data"
-   },
-   "12c5fc5f-941a-4825-90d1-bc28c9ea4688": {
-    "reported_at": 1796767862.8903298,
-    "title": "12c5fc5f-941a-4825-90d1-bc28c9ea4688",
-    "budget_cents": null,
-    "reason": "data"
-   },
-   "0f569866-9e4d-40c0-b93e-ce355823bb11": {
-    "reported_at": 1796767863.8566213,
-    "title": "0f569866-9e4d-40c0-b93e-ce355823bb11",
+   "d3ec582b-1b61-44cb-b72e-390257083d12": {
+    "reported_at": 1796770343.0212986,
+    "title": "d3ec582b-1b61-44cb-b72e-390257083d12",
     "budget_cents": null,
     "reason": "data"
    }
@@ -500,8 +489,8 @@
   },
   "readiness_alerted": false,
   "underbid_reject_alerted": {},
-  "last_check": "2026-12-09T05:43:02+07:00",
-  "detail": "Dang canh 3 intent mo, 0 bid cua minh dang mo, 3 cho duyet. Readiness LIVE."
+  "last_check": "2026-12-09T05:52:21+07:00",
+  "detail": "Dang canh 1 intent mo, 0 bid cua minh dang mo, 1 cho duyet. Readiness LIVE."
  },
  "cc0": {
   "status": "CHO-CREDENTIAL",
@@ -509,7 +498,7 @@
   "reported_paid": [],
   "reported_test": [],
   "coverage_alerted_for": null,
-  "last_check": "2026-12-09T05:43:05+07:00",
+  "last_check": "2026-12-09T05:52:23+07:00",
   "detail": "Chua co secret CC0_CF_API_TOKEN (token Cloudflare doc KV cc0-jobs, account cua Luân) - chua doc duoc don CC0."
  },
  "moltjobs": {
@@ -551,7 +540,7 @@
   },
   "agent_status": "ACTIVE",
   "seen_assignments": [],
-  "last_check": "2026-12-09T05:43:05+07:00",
+  "last_check": "2026-12-09T05:52:23+07:00",
   "detail": "Agent ACTIVE; 11 job mo; bid free thang 2026-12: 0/10. Stats: settled $42.3, fundedEmployers 1."
  },
  "owockibot": {
@@ -560,18 +549,18 @@
   "active_claim": null,
   "claims": [],
   "queued": [],
-  "last_check": "2026-12-09T05:43:07+07:00",
+  "last_check": "2026-12-09T05:52:25+07:00",
   "detail": "0 bounty dang mo; moi vong nay: 0; claim dang giu: khong."
  },
  "fiverr": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-09T05:43:09+07:00",
+  "last_check": "2026-12-09T05:52:28+07:00",
   "detail": "Ban goc doc hoat dong Fiverr qua Gmail (mail thong bao seller) - can Luân consent Gmail OAuth 1 lan (giai doan 2). Chua port phan doc mail."
  },
  "boards": {
   "status": "LIVE (loi mot phan)",
-  "last_check": "2026-12-09T05:43:09+07:00",
-  "detail": "Superteam seen 28 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 3330; HYRVE total 0; Frantic open 0, moved $2573.5. Loi nguon: {'hyrve': 'HTTP 0'}",
+  "last_check": "2026-12-09T05:52:28+07:00",
+  "detail": "Superteam seen 28 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 3331; HYRVE total 0; Frantic open 0, moved $2573.5. Loi nguon: {'hyrve': 'HTTP 0'}",
   "superteam_seen": [
    "11de63d7-6dfb-444c-8587-3d73037a4ede",
    "15ec1b70-443d-4ac3-8b69-786368c7c48e",
@@ -2636,6 +2625,7 @@
    "TSK-KKMWB9ZK",
    "TSK-KKRZ0QPE",
    "TSK-KKT8BR34",
+   "TSK-KM24EPC9",
    "TSK-KM3PFF9M",
    "TSK-KM9VE8FY",
    "TSK-KMJKWD48",
@@ -4096,7 +4086,7 @@
  },
  "seller_inbox": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-09T05:44:01+07:00",
+  "last_check": "2026-12-09T05:53:18+07:00",
   "detail": "Phu thuoc Gmail OAuth (chua consent) - KHONG port phan doc mail. Cho Luân consent 1 lan (giai doan 2) de doc mail Gumroad/Codester/Wirestock/Adobe/Upwork/Dreamstime."
  }
 }
