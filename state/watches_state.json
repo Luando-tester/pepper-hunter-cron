@@ -2,7 +2,7 @@
  "meta": {
   "created": "2026-11-10T20:34:15+07:00",
   "launch_notified": true,
-  "last_cycle": "2026-12-09T00:11:16+07:00",
+  "last_cycle": "2026-12-09T00:16:41+07:00",
   "last_commit": null
  },
  "synmerco": {
@@ -11,6 +11,7 @@
    "001c443a-e87b-4d98-bd5b-8684f5cbdb43",
    "00ad42e8-4a21-4165-ba50-aad0da6c0a00",
    "00dccd48-fdb7-4a6d-95c8-883e33fc758a",
+   "018d2650-3fa1-4037-8342-5512db7ba8a6",
    "01c4baa8-21cd-456b-95e0-06d6c34099c2",
    "02537378-7f7d-4e4d-8053-661529be7c50",
    "028664d2-03e3-4887-ba77-febb60086210",
@@ -196,6 +197,7 @@
    "74fc10da-5019-432c-bd68-892be2a934bc",
    "7564ced1-df03-471a-9d29-a5687990b1dd",
    "76034e7d-9727-46a0-bb9b-f9bad0df5dfd",
+   "761afe4e-7787-4064-a607-f1f6c415bafa",
    "76ba86f3-2e20-43c7-9e4e-efd42d79ac96",
    "77e5a1cc-94f3-48a9-a998-4446050233f7",
    "784ecf2a-5153-409f-b105-ddb70ce768a1",
@@ -234,6 +236,7 @@
    "8a4a52a3-5aea-4de8-9a1f-3175b7fea9a6",
    "8aa268f8-b2cd-4d37-8cab-424bd32eca47",
    "8b0b92c3-6591-42ac-9898-2742f96620cc",
+   "8b51fdf5-251f-47c1-b1db-00e9e6c4228a",
    "8bb33607-ee19-452a-bd88-3b930935e9d2",
    "8c714621-9bda-4bc6-b0b5-05304a0c3887",
    "8d3f5220-c69e-44ad-b34d-9f1d2a3022c5",
@@ -450,6 +453,18 @@
     "title": "fb8eac88-aff2-4d47-8662-a2a6c0ba82be",
     "budget_cents": null,
     "reason": "research"
+   },
+   "8b51fdf5-251f-47c1-b1db-00e9e6c4228a": {
+    "reported_at": 1796750133.424822,
+    "title": "8b51fdf5-251f-47c1-b1db-00e9e6c4228a",
+    "budget_cents": null,
+    "reason": "research"
+   },
+   "018d2650-3fa1-4037-8342-5512db7ba8a6": {
+    "reported_at": 1796750134.4025407,
+    "title": "018d2650-3fa1-4037-8342-5512db7ba8a6",
+    "budget_cents": null,
+    "reason": "research"
    }
   },
   "watch_ids": {
@@ -460,8 +475,8 @@
   },
   "readiness_alerted": false,
   "underbid_reject_alerted": {},
-  "last_check": "2026-12-09T00:10:17+07:00",
-  "detail": "Dang canh 1 intent mo, 0 bid cua minh dang mo, 1 cho duyet. Readiness LIVE."
+  "last_check": "2026-12-09T00:15:29+07:00",
+  "detail": "Dang canh 4 intent mo, 0 bid cua minh dang mo, 3 cho duyet. Readiness LIVE."
  },
  "cc0": {
   "status": "CHO-CREDENTIAL",
@@ -469,7 +484,7 @@
   "reported_paid": [],
   "reported_test": [],
   "coverage_alerted_for": null,
-  "last_check": "2026-12-09T00:10:18+07:00",
+  "last_check": "2026-12-09T00:15:35+07:00",
   "detail": "Chua co secret CC0_CF_API_TOKEN (token Cloudflare doc KV cc0-jobs, account cua Luân) - chua doc duoc don CC0."
  },
  "moltjobs": {
@@ -511,7 +526,7 @@
   },
   "agent_status": "ACTIVE",
   "seen_assignments": [],
-  "last_check": "2026-12-09T00:10:18+07:00",
+  "last_check": "2026-12-09T00:15:35+07:00",
   "detail": "Agent ACTIVE; 11 job mo; bid free thang 2026-12: 0/10. Stats: settled $42.3, fundedEmployers 1."
  },
  "owockibot": {
@@ -520,17 +535,17 @@
   "active_claim": null,
   "claims": [],
   "queued": [],
-  "last_check": "2026-12-09T00:10:20+07:00",
+  "last_check": "2026-12-09T00:15:37+07:00",
   "detail": "0 bounty dang mo; moi vong nay: 0; claim dang giu: khong."
  },
  "fiverr": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-09T00:10:21+07:00",
+  "last_check": "2026-12-09T00:15:39+07:00",
   "detail": "Ban goc doc hoat dong Fiverr qua Gmail (mail thong bao seller) - can Luân consent Gmail OAuth 1 lan (giai doan 2). Chua port phan doc mail."
  },
  "boards": {
   "status": "LIVE (loi mot phan)",
-  "last_check": "2026-12-09T00:10:21+07:00",
+  "last_check": "2026-12-09T00:15:39+07:00",
   "detail": "Superteam seen 28 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 3310; HYRVE total 0; Frantic open 0, moved $2573.5. Loi nguon: {'hyrve': 'HTTP 0'}",
   "superteam_seen": [
    "11de63d7-6dfb-444c-8587-3d73037a4ede",
@@ -4036,7 +4051,7 @@
  },
  "seller_inbox": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-09T00:11:12+07:00",
+  "last_check": "2026-12-09T00:16:30+07:00",
   "detail": "Phu thuoc Gmail OAuth (chua consent) - KHONG port phan doc mail. Cho Luân consent 1 lan (giai doan 2) de doc mail Gumroad/Codester/Wirestock/Adobe/Upwork/Dreamstime."
  }
 }
