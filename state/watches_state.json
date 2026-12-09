@@ -2,7 +2,7 @@
  "meta": {
   "created": "2026-11-10T20:34:15+07:00",
   "launch_notified": true,
-  "last_cycle": "2026-12-09T13:33:29+07:00",
+  "last_cycle": "2026-12-09T13:48:58+07:00",
   "last_commit": null
  },
  "synmerco": {
@@ -399,6 +399,7 @@
    "d8dc9e60-d2ad-4846-8fc1-d0cae1e03111",
    "d9798f3c-3d18-4b2f-bf5b-07be352fda6b",
    "daba8c5a-b949-4924-9bd3-30054fbdbf08",
+   "daf02985-6f6d-4ce0-8496-1ab24579f887",
    "db4b8b31-f95b-4608-be26-fd8237792cb2",
    "db8c5285-d2ba-4235-a38c-725bd845409a",
    "dbd6b05b-45b8-48ad-9ff3-97f4b072e72c",
@@ -482,7 +483,14 @@
    "unknown-korean-mcp-blog-d9be96a8d16a"
   ],
   "my_bids": {},
-  "pending": {},
+  "pending": {
+   "daf02985-6f6d-4ce0-8496-1ab24579f887": {
+    "reported_at": 1796798880.0057302,
+    "title": "daf02985-6f6d-4ce0-8496-1ab24579f887",
+    "budget_cents": null,
+    "reason": "data"
+   }
+  },
   "watch_ids": {
    "353923b1-4b46-4e5a-9e8d-725045acb113": {
     "status": "matched",
@@ -491,8 +499,8 @@
   },
   "readiness_alerted": false,
   "underbid_reject_alerted": {},
-  "last_check": "2026-12-09T13:32:33+07:00",
-  "detail": "Dang canh 0 intent mo, 0 bid cua minh dang mo, 0 cho duyet. Readiness LIVE."
+  "last_check": "2026-12-09T13:47:59+07:00",
+  "detail": "Dang canh 1 intent mo, 0 bid cua minh dang mo, 1 cho duyet. Readiness LIVE."
  },
  "cc0": {
   "status": "CHO-CREDENTIAL",
@@ -500,7 +508,7 @@
   "reported_paid": [],
   "reported_test": [],
   "coverage_alerted_for": null,
-  "last_check": "2026-12-09T13:32:34+07:00",
+  "last_check": "2026-12-09T13:48:00+07:00",
   "detail": "Chua co secret CC0_CF_API_TOKEN (token Cloudflare doc KV cc0-jobs, account cua Luân) - chua doc duoc don CC0."
  },
  "moltjobs": {
@@ -542,7 +550,7 @@
   },
   "agent_status": "ACTIVE",
   "seen_assignments": [],
-  "last_check": "2026-12-09T13:32:34+07:00",
+  "last_check": "2026-12-09T13:48:00+07:00",
   "detail": "Agent ACTIVE; 11 job mo; bid free thang 2026-12: 0/10. Stats: settled $42.3, fundedEmployers 1."
  },
  "owockibot": {
@@ -551,18 +559,18 @@
   "active_claim": null,
   "claims": [],
   "queued": [],
-  "last_check": "2026-12-09T13:32:36+07:00",
+  "last_check": "2026-12-09T13:48:02+07:00",
   "detail": "0 bounty dang mo; moi vong nay: 0; claim dang giu: khong."
  },
  "fiverr": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-09T13:32:38+07:00",
+  "last_check": "2026-12-09T13:48:03+07:00",
   "detail": "Ban goc doc hoat dong Fiverr qua Gmail (mail thong bao seller) - can Luân consent Gmail OAuth 1 lan (giai doan 2). Chua port phan doc mail."
  },
  "boards": {
   "status": "LIVE (loi mot phan)",
-  "last_check": "2026-12-09T13:32:38+07:00",
-  "detail": "Superteam seen 28 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 3453; HYRVE total 0; Frantic open 0, moved $2573.5. Loi nguon: {'hyrve': 'HTTP 0'}",
+  "last_check": "2026-12-09T13:48:03+07:00",
+  "detail": "Superteam seen 28 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 3469; HYRVE total 0; Frantic open 0, moved $2573.5. Loi nguon: {'hyrve': 'HTTP 0'}",
   "superteam_seen": [
    "11de63d7-6dfb-444c-8587-3d73037a4ede",
    "15ec1b70-443d-4ac3-8b69-786368c7c48e",
@@ -989,6 +997,7 @@
    "TSK-3WQGQ9M5",
    "TSK-3WSXJCZ1",
    "TSK-3X7DH3NP",
+   "TSK-3XXH4NYQ",
    "TSK-3Y7NAXX3",
    "TSK-3ZCEG3CP",
    "TSK-3ZFXYMDB",
@@ -1065,6 +1074,7 @@
    "TSK-4PJAKJH7",
    "TSK-4PSDG4X4",
    "TSK-4PVTJRN6",
+   "TSK-4R7R1HE2",
    "TSK-4RCAJEAQ",
    "TSK-4RFT0553",
    "TSK-4RQ9TSBE",
@@ -1509,6 +1519,7 @@
    "TSK-8NR4AW4T",
    "TSK-8P6EYWMC",
    "TSK-8PD8M57M",
+   "TSK-8PM1AM9W",
    "TSK-8PWC3GV8",
    "TSK-8Q862R34",
    "TSK-8QQFA04R",
@@ -1657,6 +1668,7 @@
    "TSK-9YCD8C6G",
    "TSK-9YJQQHBY",
    "TSK-9Z3GTS7T",
+   "TSK-9ZDGK9ZR",
    "TSK-9ZFSYP1T",
    "TSK-9ZW1219C",
    "TSK-A00KDQ1K",
@@ -1750,6 +1762,7 @@
    "TSK-AYAV1G1Z",
    "TSK-AYDEB8GZ",
    "TSK-AYN0VZ60",
+   "TSK-AZPN8BDP",
    "TSK-AZX22HYA",
    "TSK-AZXJHQYS",
    "TSK-B08GWK9X",
@@ -1819,6 +1832,7 @@
    "TSK-BNFPDMDF",
    "TSK-BP1HF6M4",
    "TSK-BP3AESRX",
+   "TSK-BP9TGCAN",
    "TSK-BPHMAK79",
    "TSK-BQP89TRB",
    "TSK-BR2TTAHT",
@@ -1830,6 +1844,7 @@
    "TSK-BSVG921Q",
    "TSK-BSVT4QMF",
    "TSK-BSWMNVN7",
+   "TSK-BSXZ95B8",
    "TSK-BSXZB30Q",
    "TSK-BT6ASA4A",
    "TSK-BTHMG5D6",
@@ -1975,6 +1990,7 @@
    "TSK-D656AKXF",
    "TSK-D6A7YDF1",
    "TSK-D6BJSBPG",
+   "TSK-D6PCPAJD",
    "TSK-D6YBKCV2",
    "TSK-D772JHCA",
    "TSK-D7T717WG",
@@ -2097,6 +2113,7 @@
    "TSK-E9SZD6X3",
    "TSK-E9VETGQG",
    "TSK-E9W2SNDA",
+   "TSK-EA6P0QBB",
    "TSK-EAC2K973",
    "TSK-EADDGJ2G",
    "TSK-EAEFK15D",
@@ -2350,6 +2367,7 @@
    "TSK-GD5NVD9A",
    "TSK-GDDSXWQQ",
    "TSK-GDPWS0HV",
+   "TSK-GEBFG0KZ",
    "TSK-GEC06Q0M",
    "TSK-GEJAFB5N",
    "TSK-GEMH2TZX",
@@ -2407,6 +2425,7 @@
    "TSK-GZ2TG4SR",
    "TSK-GZ48RYG8",
    "TSK-GZ8GXSA8",
+   "TSK-GZGZJ37X",
    "TSK-GZP9KC8Y",
    "TSK-H051XEA1",
    "TSK-H05SKDGR",
@@ -2500,6 +2519,7 @@
    "TSK-HR226DMV",
    "TSK-HRYKZASZ",
    "TSK-HS2KXWV6",
+   "TSK-HS5PWHPY",
    "TSK-HSQ3AMYH",
    "TSK-HT74AHK6",
    "TSK-HTEXGDB1",
@@ -2622,6 +2642,7 @@
    "TSK-JVWK4K94",
    "TSK-JW3CJ464",
    "TSK-JWH1D9KQ",
+   "TSK-JX00EEK2",
    "TSK-JX2C8V07",
    "TSK-JX92EVFR",
    "TSK-JXDPXF4V",
@@ -2752,6 +2773,7 @@
    "TSK-M67MT046",
    "TSK-M75YV9YF",
    "TSK-M79PX938",
+   "TSK-M8CP85DM",
    "TSK-M8S22S4R",
    "TSK-M8VFNJ0B",
    "TSK-M9KN2CDG",
@@ -3005,6 +3027,7 @@
    "TSK-PGAWNVVA",
    "TSK-PGK4K6EN",
    "TSK-PGMM5YBT",
+   "TSK-PH06KRYM",
    "TSK-PH8HS9KX",
    "TSK-PHD84Q1K",
    "TSK-PJ9E2EH6",
@@ -3553,6 +3576,7 @@
    "TSK-VBAX2DWK",
    "TSK-VBBDBQ7G",
    "TSK-VBQJ4BKM",
+   "TSK-VC0Z1PCZ",
    "TSK-VC4V3EGV",
    "TSK-VC5EFASR",
    "TSK-VC8E1EEM",
@@ -4210,7 +4234,7 @@
  },
  "seller_inbox": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-09T13:33:29+07:00",
+  "last_check": "2026-12-09T13:48:54+07:00",
   "detail": "Phu thuoc Gmail OAuth (chua consent) - KHONG port phan doc mail. Cho Luân consent 1 lan (giai doan 2) de doc mail Gumroad/Codester/Wirestock/Adobe/Upwork/Dreamstime."
  }
 }
