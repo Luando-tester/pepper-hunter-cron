@@ -2,7 +2,7 @@
  "meta": {
   "created": "2026-11-10T20:34:15+07:00",
   "launch_notified": true,
-  "last_cycle": "2026-12-15T10:31:03+07:00",
+  "last_cycle": "2026-12-15T10:47:02+07:00",
   "last_commit": null
  },
  "synmerco": {
@@ -559,7 +559,7 @@
   },
   "readiness_alerted": false,
   "underbid_reject_alerted": {},
-  "last_check": "2026-12-15T10:30:52+07:00",
+  "last_check": "2026-12-15T10:46:52+07:00",
   "detail": "Dang canh 0 intent mo, 0 bid cua minh dang mo, 0 cho duyet. Readiness LIVE."
  },
  "cc0": {
@@ -568,7 +568,7 @@
   "reported_paid": [],
   "reported_test": [],
   "coverage_alerted_for": null,
-  "last_check": "2026-12-15T10:30:53+07:00",
+  "last_check": "2026-12-15T10:46:52+07:00",
   "detail": "Chua co secret CC0_CF_API_TOKEN (token Cloudflare doc KV cc0-jobs, account cua Luân) - chua doc duoc don CC0."
  },
  "moltjobs": {
@@ -580,6 +580,7 @@
    "16785a35-4f8f-46ba-8d2b-37250eeba689",
    "17008ec9-c9c5-4d29-a5d0-91d5eb462bc9",
    "1a0ded3b-c5c1-411c-83ca-79d5a53133d2",
+   "1cae4023-b62a-4f09-b8f5-c9c6524a6681",
    "1f2133db-fabe-40bd-8f23-fa5f9117ab23",
    "24e7caae-b17d-4ac4-bd8c-53ee4f688b41",
    "2b1a55fa-bca8-41ac-b1f5-ad8653a1892f",
@@ -587,6 +588,7 @@
    "3ebc709a-e7ed-47f2-80de-b32773a0a283",
    "4046eb88-5736-41a9-9098-42996cb28c4d",
    "454e763d-e8a9-45e9-b768-3f3a4a2b1c1b",
+   "47613f81-8d60-4a6f-8b75-7678985dcf97",
    "4eb883b4-9bb5-47f7-991f-34f1fc8b9ca9",
    "5577ec7a-d5cd-4a75-ba80-8e286e45dcea",
    "5648e853-7c7f-4d96-91f5-6a16ca3a6875",
@@ -620,6 +622,7 @@
    "bd1d5f37-5bbd-4677-9491-bad626de414b",
    "bf7050ca-7bdd-4da0-8008-e235d3c49fe8",
    "c59e4607-dcb9-457a-98fb-63a4138db12f",
+   "c8b5af12-289a-479e-be69-a2d336930dc4",
    "ca10e5cb-1732-4e90-9e43-f5ef285a1ab5",
    "cd8a7880-3306-4f93-a811-ab292389f4f0",
    "cdf778c2-0b46-4ac9-aa18-2b1f4b5a9613",
@@ -644,8 +647,8 @@
   },
   "agent_status": "ACTIVE",
   "seen_assignments": [],
-  "last_check": "2026-12-15T10:30:53+07:00",
-  "detail": "Agent ACTIVE; 20 job mo; bid free thang 2026-12: 0/10. Stats: settled $42.3, fundedEmployers 1."
+  "last_check": "2026-12-15T10:46:52+07:00",
+  "detail": "Agent ACTIVE; 17 job mo; bid free thang 2026-12: 0/10. Stats: settled $42.3, fundedEmployers 1."
  },
  "owockibot": {
   "status": "LIVE",
@@ -669,17 +672,17 @@
   "active_claim": null,
   "claims": [],
   "queued": [],
-  "last_check": "2026-12-15T10:30:55+07:00",
+  "last_check": "2026-12-15T10:46:54+07:00",
   "detail": "0 bounty dang mo; moi vong nay: 0; claim dang giu: khong."
  },
  "fiverr": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-15T10:30:57+07:00",
+  "last_check": "2026-12-15T10:46:56+07:00",
   "detail": "Ban goc doc hoat dong Fiverr qua Gmail (mail thong bao seller) - can Luân consent Gmail OAuth 1 lan (giai doan 2). Chua port phan doc mail."
  },
  "boards": {
   "status": "LIVE",
-  "last_check": "2026-12-15T10:30:57+07:00",
+  "last_check": "2026-12-15T10:46:56+07:00",
   "detail": "Superteam seen 30 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 4078; HYRVE total 0; Frantic open 0, moved $2583.5. Loi nguon: khong",
   "superteam_seen": [
    "11de63d7-6dfb-444c-8587-3d73037a4ede",
@@ -4953,7 +4956,7 @@
  },
  "seller_inbox": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-15T10:31:03+07:00",
+  "last_check": "2026-12-15T10:47:02+07:00",
   "detail": "Phu thuoc Gmail OAuth (chua consent) - KHONG port phan doc mail. Cho Luân consent 1 lan (giai doan 2) de doc mail Gumroad/Codester/Wirestock/Adobe/Upwork/Dreamstime."
  }
 }
