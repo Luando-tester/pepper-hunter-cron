@@ -2,7 +2,7 @@
  "meta": {
   "created": "2026-11-10T20:34:15+07:00",
   "launch_notified": true,
-  "last_cycle": "2026-12-18T09:09:59+07:00",
+  "last_cycle": "2026-12-18T09:19:01+07:00",
   "last_commit": null
  },
  "synmerco": {
@@ -133,6 +133,7 @@
    "3bd20a94-e9f8-4b37-8749-5dc43b6f96a8",
    "3ca251a7-624f-41e1-b2b8-94e8637a9b6f",
    "3cbcb77e-e55d-4c40-b06f-9328114a153d",
+   "3ccf6fca-ae13-4d90-86d8-d57cbc7afeeb",
    "3fa88ceb-5b5e-4126-a640-acb68ab02185",
    "3fecb40e-094e-45b3-9d7e-c50a22411d81",
    "409ed8c4-0571-428d-bea1-3e5f5bf7625d",
@@ -602,27 +603,9 @@
   ],
   "my_bids": {},
   "pending": {
-   "65bff2c5-1582-45b1-b98e-1b6b88476fe6": {
-    "reported_at": 1797557447.2045882,
-    "title": "65bff2c5-1582-45b1-b98e-1b6b88476fe6",
-    "budget_cents": null,
-    "reason": "research"
-   },
-   "288036f8-cf1a-49f0-a80c-c7e8fe4bc22f": {
-    "reported_at": 1797557641.9223754,
-    "title": "288036f8-cf1a-49f0-a80c-c7e8fe4bc22f",
-    "budget_cents": null,
-    "reason": "research"
-   },
-   "839ee4e7-50f7-4819-b28c-69abd7847de5": {
-    "reported_at": 1797557747.2666926,
-    "title": "839ee4e7-50f7-4819-b28c-69abd7847de5",
-    "budget_cents": null,
-    "reason": "research"
-   },
-   "872b4e14-06b7-4175-9a2b-b75e2cd5ce12": {
-    "reported_at": 1797557938.5942042,
-    "title": "872b4e14-06b7-4175-9a2b-b75e2cd5ce12",
+   "3ccf6fca-ae13-4d90-86d8-d57cbc7afeeb": {
+    "reported_at": 1797560328.5082443,
+    "title": "3ccf6fca-ae13-4d90-86d8-d57cbc7afeeb",
     "budget_cents": null,
     "reason": "research"
    }
@@ -635,8 +618,8 @@
   },
   "readiness_alerted": false,
   "underbid_reject_alerted": {},
-  "last_check": "2026-12-18T09:09:46+07:00",
-  "detail": "Dang canh 0 intent mo, 0 bid cua minh dang mo, 4 cho duyet. Readiness LIVE."
+  "last_check": "2026-12-18T09:18:46+07:00",
+  "detail": "Dang canh 2 intent mo, 0 bid cua minh dang mo, 1 cho duyet. Readiness LIVE."
  },
  "cc0": {
   "status": "CHO-CREDENTIAL",
@@ -644,7 +627,7 @@
   "reported_paid": [],
   "reported_test": [],
   "coverage_alerted_for": null,
-  "last_check": "2026-12-18T09:09:50+07:00",
+  "last_check": "2026-12-18T09:18:49+07:00",
   "detail": "Chua co secret CC0_CF_API_TOKEN (token Cloudflare doc KV cc0-jobs, account cua Luân) - chua doc duoc don CC0."
  },
  "moltjobs": {
@@ -723,7 +706,7 @@
   },
   "agent_status": "ACTIVE",
   "seen_assignments": [],
-  "last_check": "2026-12-18T09:09:50+07:00",
+  "last_check": "2026-12-18T09:18:49+07:00",
   "detail": "Agent ACTIVE; 10 job mo; bid free thang 2026-12: 0/10. Stats: settled $42.3, fundedEmployers 1."
  },
  "owockibot": {
@@ -748,17 +731,17 @@
   "active_claim": null,
   "claims": [],
   "queued": [],
-  "last_check": "2026-12-18T09:09:52+07:00",
+  "last_check": "2026-12-18T09:18:50+07:00",
   "detail": "0 bounty dang mo; moi vong nay: 0; claim dang giu: khong."
  },
  "fiverr": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-18T09:09:53+07:00",
+  "last_check": "2026-12-18T09:18:52+07:00",
   "detail": "Ban goc doc hoat dong Fiverr qua Gmail (mail thong bao seller) - can Luân consent Gmail OAuth 1 lan (giai doan 2). Chua port phan doc mail."
  },
  "boards": {
   "status": "LIVE",
-  "last_check": "2026-12-18T09:09:53+07:00",
+  "last_check": "2026-12-18T09:18:52+07:00",
   "detail": "Superteam seen 33 listing (moi vong nay 0); RaptorX: winners=False, 402 bai nop; Taskmarket seen 5117; HYRVE total 0; Frantic open 0, moved $2583.5. Loi nguon: khong",
   "superteam_seen": [
    "11de63d7-6dfb-444c-8587-3d73037a4ede",
@@ -6074,7 +6057,7 @@
  },
  "seller_inbox": {
   "status": "CHO-CONSENT",
-  "last_check": "2026-12-18T09:09:59+07:00",
+  "last_check": "2026-12-18T09:18:57+07:00",
   "detail": "Phu thuoc Gmail OAuth (chua consent) - KHONG port phan doc mail. Cho Luân consent 1 lan (giai doan 2) de doc mail Gumroad/Codester/Wirestock/Adobe/Upwork/Dreamstime."
  }
 }
